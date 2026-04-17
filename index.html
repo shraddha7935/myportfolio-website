@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shraddha Khare Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="text-center bg-dark text-white p-4">
+    <h1>Shraddha Khare</h1>
+    <p>BCA Graduate | Aspiring Web Developer</p>
+
+    <p id="typing"></p>
+    <hr>
+
+    <button class="btn btn-light" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+    <div class="container">
+        <div class="navbar-nav mx-auto">
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+
+<section id="about" class="container mt-4 p-4 rounded shadow">
+    <h2>About Me</h2>
+    <p>
+        Hello! I’m <b>Shraddha Khare</b>, currently pursuing my <b>M.Sc. in Computer Applications</b> 
+        from Dr. D. Y. Patil Arts, Commerce & Science College, Pune.
+        <br><br>
+        I have completed my BCA with a strong academic record and a keen interest in technology.
+        <br><br>
+        I enjoy working on <b>web development</b> and love building projects that solve real problems. 
+        I have hands-on experience with HTML, CSS, JavaScript, Python, C, C++, MySQL, and Django.
+        <br><br>
+        My aim is to begin my career as a software developer and continuously grow in this field.
+    </p>
+</section>
+
+
+<section id="skills" class="container mt-4 p-4 rounded shadow">
+    <h2>Skills</h2>
+
+    <h5>Frontend</h5>
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+    </ul>
+
+    <h5>Backend</h5>
+    <ul>
+        <li>Python, Django</li>
+    </ul>
+
+    <h5>Database</h5>
+    <ul>
+        <li>MySQL</li>
+    </ul>
+
+    <h5>Other Skills</h5>
+    <ul>
+        <li>C, C++, GitHub</li>
+    </ul>
+</section>
+
+
+<section id="projects" class="container mt-4 p-4 rounded shadow">
+    <h2>Projects</h2>
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">Car Rental System</h5>
+            <p class="card-text">
+                A web-based system that allows users to book cars easily, check availability, 
+                and calculate rental costs.
+            </p>
+        </div>
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">Smart Chatbot</h5>
+            <p class="card-text">
+                A Django-based chatbot designed to provide automatic responses and assist users.
+            </p>
+        </div>
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">Voice Chatbot</h5>
+            <p class="card-text">
+                A chatbot that uses speech recognition and text-to-speech technology for interaction.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="container mt-4 p-4 rounded shadow">
+    <h2>Contact</h2>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" class="form-control mb-2" placeholder="Your Name">
+        <input type="email" id="email" class="form-control mb-2" placeholder="Your Email">
+        <textarea id="message" class="form-control mb-2" placeholder="Your Message"></textarea>
+        <button class="btn btn-primary">Send Message</button>
+    </form>
+
+    <br>
+    <p><b>Email:</b> shraddhak2104@gmail.com</p>
+    <p><b>Phone:</b> 7378725110</p>
+</section>
+
+
+<button id="topBtn" class="btn btn-dark" onclick="topFunction()">⬆</button>
+
+
+<footer class="text-center bg-dark text-white p-2 mt-4">
+    <p>© 2026 Shraddha Khare. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
